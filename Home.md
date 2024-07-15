@@ -1,6 +1,6 @@
 Welcome to the reactDoc wiki!
-
-### useState用法
+### useState 是 React 提供的一个内置 Hook
+#### useState用法
 `
 function MyButton() {
   const [count, setCount] = useState(0);
